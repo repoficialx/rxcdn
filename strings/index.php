@@ -6,7 +6,7 @@
     </head>
     <body>
         <h1>Strings</h1>
-        <a href="./denestore">Check deneStore strings</a><br>
-        <a href="./desktopassets">Check deneOS strings</a>
+        <a href="./deneos/denestore">Check deneStore strings</a><br>
+        <a href="./deneos">Check deneOS strings</a>
     </body>
 </html>
