@@ -3,6 +3,7 @@
     <head>
         <meta charset="utf-8">
         <title>rx software strings</title>
+        <link rel="stylesheet" href="/style.css">
     </head>
     <body>
         <h1>Strings</h1>
